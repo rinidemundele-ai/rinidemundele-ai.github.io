@@ -1,0 +1,30 @@
+body { font-family: Arial, sans-serif; background: #f3f4f6; }
+
+div.conteneur {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.carte {
+  color:white;
+  background: rgb(24, 12, 206);
+  border: 2px solid #e72807;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+.carte:hover {
+  color: rgb(24, 12, 206);
+  background: rgb(224, 215, 212);
+  transform: translateY(-5px);
+}
+@media (max-width: 600px) {
+  .conteneur {
+    flex-direction: column;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+}
